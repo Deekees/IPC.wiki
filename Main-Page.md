@@ -1,7 +1,11 @@
 An **Internet Protocol Chat (IPC)** application is a software platform that enables real-time communication and exchange of messages between users over the internet using the Internet Protocol suite. This type of application allows users to engage in text-based conversations, share multimedia files, and collaborate in various ways through a secure and reliable network. Right now it is just text but more will be available in the future!
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+
 **Overview**
 The Internet Protocol chat application is built on the foundation of the Internet Protocol suite, which includes TCP/IP (Transmission Control Protocol/Internet Protocol). TCP/IP ensures reliable data transmission between devices over the internet. The application utilizes these protocols to establish connections, manage data transmission, and deliver messages to the intended recipients.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **Coming Soon**
 Multimedia Sharing
@@ -18,6 +22,8 @@ Users can use emojis and stickers to express emotions and add a fun element to t
 
 Notifications
 The application provides notifications to users for new messages, ensuring that they are informed of incoming messages even when the application is in the background.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 **How It Works**
 The Internet Protocol chat application operates through a client-server architecture. Here is a simplified overview of its functioning:
