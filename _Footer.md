@@ -1,0 +1,1 @@
+Upon using the software you are agreeing to whatever happens in or out of the application is upon your responsibility.
